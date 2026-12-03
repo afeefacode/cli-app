@@ -1,6 +1,6 @@
 {
     "name": "afeefa/cli-app",
-    "version": "0.0.45",
+    "version": "0.0.46",
     "type": "library",
     "description": "Convenient wrapper around symfony console",
     "license": "MIT",
